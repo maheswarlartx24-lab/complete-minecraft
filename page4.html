@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Diamonds</title>
+
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #061d30, #126b83, #101010);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.78);
+            border: 2px solid #00FFFF; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #00FFFF; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #00FFFF; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #087e8b; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #00FFFF;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>Find Diamonds</h1>
+
+    <h3>1. Explore Underground</h3>
+    <p>
+        1. Find a cave or mine underground.<br>
+        2. Carry an iron pickaxe.<br>
+        3. Place torches to light your path.<br>
+        4. Watch out for hostile mobs.<br>
+        5. Explore deep underground.
+    </p>
+
+    <hr>
+
+    <h3>2. Find Diamond Ore</h3>
+    <p>
+        1. Explore deep underground, especially around Y-level -59 in modern Overworld versions.<br>
+        2. Look for diamond ore.<br>
+        3. Mine diamond ore using an iron pickaxe or better.<br>
+        4. Collect the diamonds.<br>
+        5. Store your valuable items safely.
+    </p>
+
+    <hr>
+
+    <h3>3. Craft Diamond Equipment</h3>
+    <p>
+        1. Craft a diamond pickaxe.<br>
+        2. Craft a diamond sword if you have enough diamonds.<br>
+        3. Save diamonds for important equipment.<br>
+        4. Make an enchanting table if you have the materials.
+    </p>
+
+    <hr>
+
+    <h3>4. Collect Obsidian</h3>
+    <p>
+        1. Find a lava pool.<br>
+        2. Use water to turn source lava blocks into obsidian.<br>
+        3. Mine obsidian with a diamond pickaxe.<br>
+        4. Collect at least 10 obsidian blocks for a basic portal.
+    </p>
+
+    <h2>Mission Goal</h2>
+    <p class="goal">Obtain diamonds and prepare materials for the Nether.</p>
+
+    <div class="navigation">
+        <a href="page3.html">← Previous</a>
+        <a href="page5.html">Next: Enter the Nether →</a>
+    </div>
+
+</div>
+</body>
+</html>

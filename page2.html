@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starting Your Survival World</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102416, #315b32, #101010);
+            background-attachment: fixed;
+            text-align: center;
+            animation: fade 1.5s;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            background: rgba(0,0,0,0.78);
+            border: 2px solid #7CFC00;
+            border-radius: 15px;
+            animation: slide 1.2s;
+        }
+
+        h1 {
+            color: #FFD700;
+            text-shadow: 3px 3px 5px black;
+            animation: glow 2s infinite alternate;
+        }
+
+        h2 { color: #FFD700; }
+        h3 {
+            color: #7CFC00;
+            text-align: left;
+            text-shadow: 2px 2px 4px black;
+            transition: 0.4s;
+        }
+
+        h3:hover {
+            color: white;
+            transform: translateX(10px);
+        }
+
+        p {
+            color: white;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        hr {
+            border: 1px solid #7CFC00;
+            margin: 25px 0;
+        }
+
+        .goal {
+            color: #7CFC00;
+            font-weight: bold;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        a {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #FFD700;
+            color: black;
+            transform: scale(1.08);
+        }
+
+        @keyframes glow {
+            from { text-shadow: 2px 2px 5px black; }
+            to { text-shadow: 0 0 20px #FFD700; }
+        }
+
+        @keyframes fade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slide {
+            from { opacity: 0; transform: translateY(35px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media(max-width:600px) {
+            body { padding: 10px; }
+            .content { padding: 15px; }
+        }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>Starting Your Survival World</h1>
+
+    <h3>1. Create a New World</h3>
+    <p>
+        1. Open Minecraft.<br>
+        2. Select Singleplayer or Play.<br>
+        3. Click Create New World.<br>
+        4. Enter a world name.<br>
+        5. Select Survival Mode.<br>
+        6. Choose your difficulty.<br>
+        7. Create the world.
+    </p>
+
+    <hr>
+
+    <h3>2. Collect Wood</h3>
+    <p>
+        1. Find an oak, birch, spruce or other tree.<br>
+        2. Break its logs.<br>
+        3. Collect approximately 10–15 logs.<br>
+        4. Open your inventory.<br>
+        5. Convert logs into wooden planks.<br>
+        6. Craft a crafting table.<br>
+        7. Make wooden tools.
+    </p>
+
+    <hr>
+
+    <h3>3. Build Your First Shelter</h3>
+    <p>
+        1. Find a suitable flat area.<br>
+        2. Collect wood and building blocks.<br>
+        3. Build a small house.<br>
+        4. Add a door and torches.<br>
+        5. Craft a bed using wool and planks.<br>
+        6. Place your bed inside the house.
+    </p>
+
+    <hr>
+
+    <h3>4. Collect Food</h3>
+    <p>
+        1. Find animals or crops.<br>
+        2. Collect food.<br>
+        3. Craft a furnace.<br>
+        4. Cook food if needed.<br>
+        5. Keep enough food in your inventory.
+    </p>
+
+    <h2>Mission Goal</h2>
+    <p class="goal">Get basic tools, food and shelter.</p>
+
+    <div class="navigation">
+        <a href="index.html">←Previous</a>
+        <a href="page3.html">Next: Prepare for Mining →</a>
+    </div>
+
+</div>
+</body>
+</html>

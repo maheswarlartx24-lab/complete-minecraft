@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the Stronghold</title>
+
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #17202b, #45545f, #10151b);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.80);
+            border: 2px solid #7CFC00; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #7CFC00; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #7CFC00; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #4caf50; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #FFD700;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>Find the Stronghold</h1>
+
+    <h3>1. Use Eyes of Ender</h3>
+    <p>
+        1. Select an Eye of Ender.<br>
+        2. Throw it to reveal the direction of the Stronghold.<br>
+        3. Follow the direction in which it travels.<br>
+        4. Repeat the process as you travel.<br>
+        5. Follow the Eye underground when it points down.
+    </p>
+
+    <hr>
+
+    <h3>2. Explore the Stronghold</h3>
+    <p>
+        1. Enter the Stronghold.<br>
+        2. Explore its rooms and corridors.<br>
+        3. Place torches to light dark areas.<br>
+        4. Watch out for hostile mobs.<br>
+        5. Look for the End Portal room.
+    </p>
+
+    <hr>
+
+    <h3>3. Find the End Portal</h3>
+    <p>
+        1. Locate the portal room.<br>
+        2. Find the End Portal frame.<br>
+        3. Check which frames are empty.<br>
+        4. Place Eyes of Ender in the empty frames.<br>
+        5. Activate the portal.
+    </p>
+
+    <hr>
+
+    <h3>4. Prepare for the End</h3>
+    <p>
+        1. Store unnecessary items safely.<br>
+        2. Carry armor and weapons.<br>
+        3. Carry plenty of food.<br>
+        4. Carry a bow and arrows.<br>
+        5. Check your inventory before entering.
+    </p>
+
+    <h2>Mission Goal</h2>
+    <p class="goal">Activate the End Portal and prepare for the final challenge.</p>
+
+    <div class="navigation">
+        <a href="page6.html">← Previous</a>
+        <a href="page8.html">Next: Ender Dragon →</a>
+    </div>
+
+</div>
+</body>
+</html>

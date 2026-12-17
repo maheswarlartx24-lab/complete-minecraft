@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collect Ender Pearls</title>
+
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #100c35, #402b73, #09091c);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.80);
+            border: 2px solid #a78bfa; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #c4b5fd; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #a78bfa; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #6544a5; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #a78bfa;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>Collect Ender Pearls</h1>
+
+    <h3>1. Find Endermen</h3>
+    <p>
+        1. Explore suitable areas in the Overworld.<br>
+        2. Look for Endermen, especially at night.<br>
+        3. Prepare your armor and equipment.<br>
+        4. Collect Ender Pearls when they drop.
+    </p>
+
+    <hr>
+
+    <h3>2. Other Ways to Obtain Pearls</h3>
+    <p>
+        1. Visit a village with a cleric villager.<br>
+        2. Level up the cleric's trades.<br>
+        3. Check whether Ender Pearls are available for trading.<br>
+        4. Collect enough pearls.
+    </p>
+
+    <hr>
+
+    <h3>3. Make Blaze Powder</h3>
+    <p>
+        1. Open your crafting menu.<br>
+        2. Place a Blaze Rod in the crafting grid.<br>
+        3. Convert it into Blaze Powder.<br>
+        4. Keep the Blaze Powder in your inventory.
+    </p>
+
+    <hr>
+
+    <h3>4. Craft Eyes of Ender</h3>
+    <p>
+        1. Open the crafting table.<br>
+        2. Combine one Ender Pearl with one Blaze Powder.<br>
+        3. Collect the Eye of Ender.<br>
+        4. Craft additional Eyes of Ender.<br>
+        5. Carry extra Eyes in case some break when thrown.
+    </p>
+
+    <h2>Mission Goal</h2>
+    <p class="goal">Prepare enough Eyes of Ender to locate and activate the End Portal.</p>
+
+    <div class="navigation">
+        <a href="page5.html">← Previous</a>
+        <a href="page7.html">Next: Find the Stronghold →</a>
+    </div>
+
+</div>
+</body>
+</html>

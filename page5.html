@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter the Nether</title>
+
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #390900, #9b2510, #170000);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.80);
+            border: 2px solid #ff5722; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #ff7043; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #ff5722; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #d84315; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #ff5722;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>Enter the Nether</h1>
+
+    <h3>1. Build a Nether Portal</h3>
+    <p>
+        1. Collect obsidian.<br>
+        2. Build a rectangular portal frame.<br>
+        3. Leave the middle empty.<br>
+        4. Activate the portal using flint and steel.<br>
+        5. Enter the Nether.
+    </p>
+
+    <hr>
+
+    <h3>2. Explore the Nether</h3>
+    <p>
+        1. Carry good armor.<br>
+        2. Carry food and building blocks.<br>
+        3. Keep your coordinates recorded.<br>
+        4. Explore carefully.<br>
+        5. Watch out for lava and hostile mobs.<br>
+        6. Consider carrying a piece of gold armor to help avoid Piglin hostility.
+    </p>
+
+    <hr>
+
+    <h3>3. Find a Nether Fortress</h3>
+    <p>
+        1. Explore the Nether.<br>
+        2. Search for a Nether Fortress.<br>
+        3. Explore its corridors.<br>
+        4. Look for Blaze mobs.<br>
+        5. Collect Blaze Rods.
+    </p>
+
+    <hr>
+
+    <h3>4. Return to the Overworld</h3>
+    <p>
+        1. Keep your collected materials safe.<br>
+        2. Find your Nether portal.<br>
+        3. Return to the Overworld.<br>
+        4. Store your Blaze Rods safely.
+    </p>
+
+    <h2>Mission Goal</h2>
+    <p class="goal">Collect Blaze Rods for crafting Eyes of Ender.</p>
+
+    <div class="navigation">
+        <a href="page4.html">← Previous</a>
+        <a href="page6.html">Next: Ender Pearls →</a>
+    </div>
+
+</div>
+</body>
+</html>

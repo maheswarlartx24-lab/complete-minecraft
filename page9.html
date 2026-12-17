@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Minecraft</title>
+
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102d1b, #3e713c, #101010);
+            background-attachment: fixed; text-align: center;
+            animation: fade 1.5s;
+        }
+        .content {
+            max-width: 900px; margin: auto; padding: 25px;
+            background: rgba(0,0,0,0.80);
+            border: 2px solid #FFD700; border-radius: 15px;
+            animation: slide 1.2s;
+        }
+        h1 { color: #FFD700; animation: glow 2s infinite alternate; }
+        h2 { color: #FFD700; }
+        h3 { color: #7CFC00; text-align: left; transition: 0.4s; }
+        h3:hover { color: white; transform: translateX(10px); }
+        p { color: white; text-align: justify; line-height: 1.8; }
+        hr { border: 1px solid #FFD700; margin: 25px 0; }
+        .goal { color: #7CFC00; font-weight: bold; }
+        .navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+        a { background: #4caf50; color: white; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: 0.3s; }
+        a:hover { background: #FFD700; color: black; transform: scale(1.08); }
+        @keyframes glow { from {text-shadow: 2px 2px 5px black;} to {text-shadow: 0 0 20px #FFD700;} }
+        @keyframes fade { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slide { from {opacity: 0; transform: translateY(35px);} to {opacity: 1; transform: translateY(0);} }
+        @media(max-width:600px) { body {padding: 10px;} .content {padding: 15px;} }
+    </style>
+</head>
+
+<body>
+<div class="content">
+
+    <h1>CONGRATULATIONS!</h1>
+    <h2>You Completed Minecraft Survival!</h2>
+
+    <h3>1. Explore the End</h3>
+    <p>
+        1. Explore the End dimension.<br>
+        2. Find End Cities.<br>
+        3. Search for End Ships.<br>
+        4. Collect useful loot.<br>
+        5. Look for an Elytra.
+    </p>
+
+    <hr>
+
+    <h3>2. Improve Your Survival Base</h3>
+    <p>
+        1. Build a bigger house.<br>
+        2. Create a storage room.<br>
+        3. Build farms.<br>
+        4. Make an enchanting room.<br>
+        5. Organize your chests.<br>
+        6. Decorate your base.<br>
+        7. Build a Nether portal room.
+    </p>
+
+    <hr>
+
+    <h3>3. Explore New Adventures</h3>
+    <p>
+        1. Explore different biomes.<br>
+        2. Visit villages.<br>
+        3. Find rare structures.<br>
+        4. Collect rare resources.<br>
+        5. Build your own Minecraft city.
+    </p>
+
+    <hr>
+
+    <h3>4. Become a Minecraft Expert</h3>
+    <p>
+        1. Learn Redstone.<br>
+        2. Build automatic farms.<br>
+        3. Create secret doors.<br>
+        4. Build impressive structures.<br>
+        5. Try new survival challenges.
+    </p>
+
+    <hr>
+
+    <h1>🏆 MISSION COMPLETED!</h1>
+
+    <p class="goal">
+        You have completed the main Minecraft survival progression.
+        Your next adventure starts now!
+    </p>
+
+    <div class="navigation">
+        <a href="page8.html">← Previous</a>
+        <a href="index.html">Return to Home</a>
+    </div>
+
+</div>
+</body>
+</html>
